@@ -1,0 +1,11 @@
+{
+  "name": "interactive-school-landing",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs",
+    "bookings": "node server.mjs --bookings"
+  }
+}
