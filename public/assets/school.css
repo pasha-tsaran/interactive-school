@@ -49,7 +49,7 @@ h1 em{color:var(--red);font-style:normal}
 .desk-art::before{content:"";position:absolute;inset:0;background:url(us-flag-fabric.webp) 44% center / cover no-repeat;filter:saturate(.67) contrast(.88);opacity:.85;mask-image:linear-gradient(var(--fade-direction),black 12%,rgba(0,0,0,.96) 42%,rgba(0,0,0,.7) 66%,rgba(0,0,0,.26) 86%,transparent 100%)}
 .facts dl>div{position:relative;isolation:isolate;height:110px;display:flex;flex-direction:column;justify-content:center;padding:12px 20px;background-color:var(--paper)}
 .facts dl>div+div{border-top:1px solid #dfd6c8}
-.facts dl>div::after{content:"";z-index:-1;right:5%;top:4%;opacity:.14}
+.facts dl>div::after{content:"";z-index:-1;right:5%;top:4%;opacity:.23}
 .facts dl>div:nth-child(2)::after{right:13%}
 .facts dt{font-size:36px;font-weight:750;line-height:1.2;letter-spacing:-.05em}
 .facts dd{color:#544639;margin-top:3px}
@@ -64,7 +64,7 @@ h1 em{color:var(--red);font-style:normal}
   position:absolute;display:block;width:var(--object-size,92px);aspect-ratio:1;pointer-events:none;
   background:url(study-objects.webp) var(--frame,0%) center / 400% 100% no-repeat
 }
-.study-object{opacity:.22}
+.study-object{opacity:.32}
 .book,.facts dl>div:nth-child(3)::after{--frame:0%;--object-size:104px;--period-x:19s;--period-y:14s;--phase:-7s}
 .cup,.facts dl>div:nth-child(2)::after{--frame:33.3333%;--object-size:81px;--period-x:14s;--period-y:21s;--phase:-10s}
 .phones,.facts dl>div:nth-child(1)::after{--frame:66.6667%;--object-size:92px;--period-x:23s;--period-y:16s;--phase:-3s}
@@ -178,9 +178,9 @@ legend{padding:0;margin-bottom:8px}
   .hero-actions{margin-top:24px;gap:10px}.hero-actions .btn{min-height:50px;padding:12px 18px}
   .facts{display:grid;grid-template-columns:32% 1fr}
   .desk-art{--fade-direction:to right;min-height:0}
-  .facts dl>div::after{--object-size:56px;right:1%;top:12%;opacity:.11}
+  .facts dl>div::after{--object-size:56px;right:1%;top:12%;opacity:.17}
   .facts dl>div:nth-child(2)::after{right:4%}
-  .study-object{width:64px;opacity:.17}
+  .study-object{width:64px;opacity:.25}
   .art-field>:first-child{left:1%}
   .art-field>:last-child{right:0}
   .art-field>:nth-child(2){left:73%;top:39%}
